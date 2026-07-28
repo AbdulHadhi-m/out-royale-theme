@@ -11,8 +11,20 @@ document.addEventListener('DOMContentLoaded', () => {
   initCartDrawer();
   initQuantityControls();
   initAddToCartHandlers();
+  initBackToTop();
   updateCartUI();
 });
+
+/**
+ * Back to Top Smooth Scroll
+ */
+function initBackToTop() {
+  const btn = document.querySelector('.js-back-to-top');
+  if (!btn) return;
+  btn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
 
 /**
  * 1. Cart Drawer Slide-out Toggle

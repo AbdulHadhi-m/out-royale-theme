@@ -2,15 +2,25 @@
   STRATOS THEME - SECTION: CRYSTAL SERIES (WHITE BACKGROUND)
 {% endcomment %}
 
-<section id="crystal-section" class="section-white">
+<section id="crystal-section" class="section-white" style="position: relative;">
   <div class="stratos-container">
-    <h2 class="section-title-dark">CRYSTAL SERIES</h2>
+    <div style="position: relative; display: flex; align-items: center; justify-content: center; margin-bottom: 40px;">
+      <button class="slider-nav-btn slider-nav-prev" aria-label="Previous Slide">‹</button>
+      <h2 class="section-title-dark" style="margin-bottom: 0;">CRYSTAL SERIES</h2>
+      <button class="slider-nav-btn slider-nav-next" aria-label="Next Slide">›</button>
+    </div>
+
     <div class="product-grid-4">
 
       <!-- Card 1 -->
       <article class="p-card">
         <div class="p-card__media">
+          <span class="p-card__stock-badge">Out of stock</span>
           <img src="{{ 'crystal_saga.png' | asset_url }}" alt="Crystal Saga Eau De Parfum" class="p-card__img">
+          <div class="p-card__quick-actions">
+            <button class="p-card__icon-btn" aria-label="Add to Wishlist">🤍</button>
+            <button class="p-card__icon-btn js-quickview-btn" aria-label="Quick View" data-title="Crystal Saga Eau De Parfum" data-price="1299" data-image="{{ 'crystal_saga.png' | asset_url }}">🔍</button>
+          </div>
           <div class="p-card__hover-bar">
             <div class="qty-control">
               <button class="qty-btn qty-minus">-</button>
@@ -31,7 +41,12 @@
       <!-- Card 2 -->
       <article class="p-card">
         <div class="p-card__media">
+          <span class="p-card__stock-badge">Out of stock</span>
           <img src="{{ 'perfume_nuit.png' | asset_url }}" alt="Crystal Oud Eau De Parfum" class="p-card__img">
+          <div class="p-card__quick-actions">
+            <button class="p-card__icon-btn" aria-label="Add to Wishlist">🤍</button>
+            <button class="p-card__icon-btn js-quickview-btn" aria-label="Quick View" data-title="Crystal Oud Eau De Parfum" data-price="1299" data-image="{{ 'perfume_nuit.png' | asset_url }}">🔍</button>
+          </div>
           <div class="p-card__hover-bar">
             <div class="qty-control">
               <button class="qty-btn qty-minus">-</button>
@@ -53,6 +68,10 @@
       <article class="p-card">
         <div class="p-card__media">
           <img src="{{ 'perfume_hero.png' | asset_url }}" alt="Crystal Leather Eau De Parfum" class="p-card__img">
+          <div class="p-card__quick-actions">
+            <button class="p-card__icon-btn" aria-label="Add to Wishlist">🤍</button>
+            <button class="p-card__icon-btn js-quickview-btn" aria-label="Quick View" data-title="Crystal Leather Eau De Parfum" data-price="1299" data-image="{{ 'perfume_hero.png' | asset_url }}">🔍</button>
+          </div>
           <div class="p-card__hover-bar">
             <div class="qty-control">
               <button class="qty-btn qty-minus">-</button>
@@ -74,6 +93,10 @@
       <article class="p-card">
         <div class="p-card__media">
           <img src="{{ 'perfume_ocean.png' | asset_url }}" alt="Crystal Rouge Eau De Parfum" class="p-card__img">
+          <div class="p-card__quick-actions">
+            <button class="p-card__icon-btn" aria-label="Add to Wishlist">🤍</button>
+            <button class="p-card__icon-btn js-quickview-btn" aria-label="Quick View" data-title="Crystal Rouge Eau De Parfum" data-price="1299" data-image="{{ 'perfume_ocean.png' | asset_url }}">🔍</button>
+          </div>
           <div class="p-card__hover-bar">
             <div class="qty-control">
               <button class="qty-btn qty-minus">-</button>

@@ -2,15 +2,24 @@
   STRATOS THEME - SECTION: AMAZING AIR SHOTS (WHITE BACKGROUND)
 {% endcomment %}
 
-<section id="airshots-section" class="section-white">
+<section id="airshots-section" class="section-white" style="position: relative;">
   <div class="stratos-container">
-    <h2 class="section-title-dark">AMAZING AIR SHOTS</h2>
+    <div style="position: relative; display: flex; align-items: center; justify-content: center; margin-bottom: 40px;">
+      <button class="slider-nav-btn slider-nav-prev" aria-label="Previous Slide">‹</button>
+      <h2 class="section-title-dark" style="margin-bottom: 0;">AMAZING AIR SHOTS</h2>
+      <button class="slider-nav-btn slider-nav-next" aria-label="Next Slide">›</button>
+    </div>
+
     <div class="product-grid-4">
 
       <!-- Product 1 -->
       <article class="p-card">
         <div class="p-card__media">
           <img src="{{ 'perfume_airshot.png' | asset_url }}" alt="Air Shot Sweet Escape" class="p-card__img">
+          <div class="p-card__quick-actions">
+            <button class="p-card__icon-btn" aria-label="Add to Wishlist">🤍</button>
+            <button class="p-card__icon-btn js-quickview-btn" aria-label="Quick View" data-title="Air Shot Sweet Escape" data-price="199" data-image="{{ 'perfume_airshot.png' | asset_url }}">🔍</button>
+          </div>
           <div class="p-card__hover-bar">
             <div class="qty-control">
               <button class="qty-btn qty-minus">-</button>
@@ -32,6 +41,10 @@
       <article class="p-card">
         <div class="p-card__media">
           <img src="{{ 'perfume_airshot.png' | asset_url }}" alt="Air Shot Romance" class="p-card__img">
+          <div class="p-card__quick-actions">
+            <button class="p-card__icon-btn" aria-label="Add to Wishlist">🤍</button>
+            <button class="p-card__icon-btn js-quickview-btn" aria-label="Quick View" data-title="Air Shot Romance" data-price="199" data-image="{{ 'perfume_airshot.png' | asset_url }}">🔍</button>
+          </div>
           <div class="p-card__hover-bar">
             <div class="qty-control">
               <button class="qty-btn qty-minus">-</button>
@@ -53,6 +66,10 @@
       <article class="p-card">
         <div class="p-card__media">
           <img src="{{ 'perfume_airshot.png' | asset_url }}" alt="Air Shot Lotus & Peony" class="p-card__img">
+          <div class="p-card__quick-actions">
+            <button class="p-card__icon-btn" aria-label="Add to Wishlist">🤍</button>
+            <button class="p-card__icon-btn js-quickview-btn" aria-label="Quick View" data-title="Air Shot Lotus & Peony" data-price="199" data-image="{{ 'perfume_airshot.png' | asset_url }}">🔍</button>
+          </div>
           <div class="p-card__hover-bar">
             <div class="qty-control">
               <button class="qty-btn qty-minus">-</button>
@@ -73,7 +90,12 @@
       <!-- Product 4 -->
       <article class="p-card">
         <div class="p-card__media">
+          <span class="p-card__stock-badge">Out of stock</span>
           <img src="{{ 'perfume_airshot.png' | asset_url }}" alt="Lomax Blue" class="p-card__img">
+          <div class="p-card__quick-actions">
+            <button class="p-card__icon-btn" aria-label="Add to Wishlist">🤍</button>
+            <button class="p-card__icon-btn js-quickview-btn" aria-label="Quick View" data-title="Lomax Blue" data-price="199" data-image="{{ 'perfume_airshot.png' | asset_url }}">🔍</button>
+          </div>
           <div class="p-card__hover-bar">
             <div class="qty-control">
               <button class="qty-btn qty-minus">-</button>

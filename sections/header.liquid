@@ -8,17 +8,32 @@
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
         <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
       </svg>
-      {{ shop.name | default: "THE PERFUME SHŌP" }}
+      <span>{{ section.settings.logo_text | default: "THE PERFUME SHOP" }}</span>
     </a>
 
     <ul class="main-menu">
-      <li><a href="{{ routes.root_url }}" class="main-menu__link" style="color: var(--color-accent-gold);">HOME</a></li>
-      <li><a href="#series-section" class="main-menu__link">SHOP ▾</a></li>
-      <li><a href="#gender-section" class="main-menu__link">MEN</a></li>
-      <li><a href="#gender-section" class="main-menu__link">WOMEN</a></li>
-      <li><a href="#gender-section" class="main-menu__link">UNISEX</a></li>
-      <li><a href="#footer-section" class="main-menu__link">ABOUT US</a></li>
-      <li><a href="#footer-section" class="main-menu__link">CONTACT US</a></li>
+      <li class="main-menu__item"><a href="{{ routes.root_url }}" class="main-menu__link" style="color: #000000; font-weight: 600;">HOME</a></li>
+      
+      <li class="main-menu__item main-menu__has-dropdown">
+        <a href="#series-section" class="main-menu__link">SHOP ▾</a>
+        <div class="main-menu__dropdown">
+          <a href="#series-section" class="main-menu__dropdown-item">Niche Series</a>
+          <a href="#crystal-section" class="main-menu__dropdown-item">Crystal Series</a>
+          <a href="#series-section" class="main-menu__dropdown-item">Pure Series</a>
+          <a href="#airshots-section" class="main-menu__dropdown-item">Air Shots Series</a>
+          <a href="#airshots-section" class="main-menu__dropdown-item">Luxury Gift Set</a>
+          <a href="#handwash-section" class="main-menu__dropdown-item">Handwash Series</a>
+          <a href="#airshots-section" class="main-menu__dropdown-item">Car Freshner</a>
+          <a href="#airshots-section" class="main-menu__dropdown-item">Body Mist Series</a>
+          <a href="#handwash-section" class="main-menu__dropdown-item">Attar</a>
+        </div>
+      </li>
+
+      <li class="main-menu__item"><a href="#gender-section" class="main-menu__link">MEN</a></li>
+      <li class="main-menu__item"><a href="#gender-section" class="main-menu__link">WOMEN</a></li>
+      <li class="main-menu__item"><a href="#gender-section" class="main-menu__link">UNISEX</a></li>
+      <li class="main-menu__item"><a href="#footer-section" class="main-menu__link">ABOUT US</a></li>
+      <li class="main-menu__item"><a href="#footer-section" class="main-menu__link">CONTACT US</a></li>
     </ul>
 
     <div class="header-actions">
@@ -36,6 +51,12 @@
 {
   "name": "Header",
   "settings": [
+    {
+      "type": "text",
+      "id": "logo_text",
+      "label": "Brand Logo Text",
+      "default": "THE PERFUME SHOP"
+    },
     {
       "type": "link_list",
       "id": "menu",

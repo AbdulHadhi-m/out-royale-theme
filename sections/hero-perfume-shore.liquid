@@ -27,12 +27,21 @@
       </div>
 
       <div class="hero-shore__image-wrapper">
-        <img src="{{ section.settings.hero_image | image_url: width: 1200 | default: 'perfume_hero.png' | asset_url }}" 
-             alt="{{ section.settings.title | escape }}" 
-             class="hero-shore__image"
-             loading="eager"
-             width="800"
-             height="1000" />
+        {% if section.settings.hero_image != blank %}
+          <img src="{{ section.settings.hero_image | image_url: width: 1200 }}" 
+               alt="{{ section.settings.title | escape }}" 
+               class="hero-shore__image"
+               loading="eager"
+               width="800"
+               height="1000" />
+        {% else %}
+          <img src="{{ 'perfume_hero.png' | asset_url }}" 
+               alt="{{ section.settings.title | escape }}" 
+               class="hero-shore__image"
+               loading="eager"
+               width="800"
+               height="1000" />
+        {% endif %}
       </div>
     </div>
   </div>

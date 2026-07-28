@@ -4,18 +4,24 @@
 {% endcomment %}
 
 <article class="product-card" data-category="{{ product.category | default: 'niche' }}" data-gender="{{ product.gender | default: 'unisex' }}">
-  <div class="product-card__media">
-    <span class="product-card__badge">{{ product.badge | default: 'EXTRAIT DE PARFUM' }}</span>
-    <img src="{{ product.featured_image | asset_url }}" 
-         alt="{{ product.title | escape }}" 
+    {% assign card_img_src = 'perfume_hero.png' | asset_url %}
+    {% if product.featured_image != blank %}
+      {% if product.featured_image.src or product.featured_image.width %}
+        {% assign card_img_src = product.featured_image | image_url: width: 600 %}
+      {% else %}
+        {% assign card_img_src = product.featured_image | asset_url %}
+      {% endif %}
+    {% endif %}
+    <img src="{{ card_img_src }}" 
+         alt="{{ product.title | default: 'Product Image' | escape }}" 
          class="product-card__img" 
          loading="lazy" 
          width="600" 
          height="750">
     <button class="product-card__quickview-btn" 
-            data-title="{{ product.title }}" 
+            data-title="{{ product.title | escape }}" 
             data-price="{{ product.price }}" 
-            data-image="{{ product.featured_image | asset_url }}" 
+            data-image="{{ card_img_src }}" 
             data-notes="{{ product.notes }}">
       QUICK VIEW
     </button>
