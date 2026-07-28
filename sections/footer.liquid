@@ -1,0 +1,88 @@
+{% comment %}
+  STRATOS THEME - SECTION: FOOTER
+{% endcomment %}
+
+<footer id="footer-section" class="footer-main">
+  <div class="stratos-container">
+    
+    <!-- Value Proposition Grid -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--spacing-xl); text-align: center; margin-bottom: var(--spacing-3xl); padding-bottom: var(--spacing-2xl); border-bottom: 1px solid var(--color-border-subtle);">
+      <div>
+        <div style="font-size: 1.5rem; margin-bottom: var(--spacing-xs);">🌐</div>
+        <h4 style="font-family: var(--font-serif); font-size: 0.95rem; letter-spacing: 0.1em; color: var(--color-text-primary);">SHIPPING ALL OVER INDIA</h4>
+        <p style="font-size: 0.8rem; color: var(--color-text-muted); margin-top: var(--spacing-3xs);">Enjoy fast and reliable shipping to any location across India.</p>
+      </div>
+
+      <div>
+        <div style="font-size: 1.5rem; margin-bottom: var(--spacing-xs);">🚚</div>
+        <h4 style="font-family: var(--font-serif); font-size: 0.95rem; letter-spacing: 0.1em; color: var(--color-text-primary);">FREE SHIPPING</h4>
+        <p style="font-size: 0.8rem; color: var(--color-text-muted); margin-top: var(--spacing-3xs);">Enjoy the convenience of free shipping on all your orders.</p>
+      </div>
+
+      <div>
+        <div style="font-size: 1.5rem; margin-bottom: var(--spacing-xs);">🛡️</div>
+        <h4 style="font-family: var(--font-serif); font-size: 0.95rem; letter-spacing: 0.1em; color: var(--color-text-primary);">SECURITY PAYMENT</h4>
+        <p style="font-size: 0.8rem; color: var(--color-text-muted); margin-top: var(--spacing-3xs);">Safe and secure transactions with advanced encryption.</p>
+      </div>
+    </div>
+
+    <!-- Main Footer Columns -->
+    <div class="footer-grid">
+      <div>
+        <h4 class="footer-col-title">QUICK LINKS</h4>
+        <ul class="footer-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Terms of Services</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-col-title">SHOP BY NOTES</h4>
+        <ul class="footer-links">
+          <li><a href="#">Musk</a></li>
+          <li><a href="#">Vanilla</a></li>
+          <li><a href="#">Sandalwood</a></li>
+          <li><a href="#">Lemon</a></li>
+          <li><a href="#">Jasmine</a></li>
+          <li><a href="#">Woody</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-col-title">COLLECTIONS</h4>
+        <ul class="footer-links">
+          <li><a href="#">Crystal Series</a></li>
+          <li><a href="#">Pure Series</a></li>
+          <li><a href="#">Air Shots Series</a></li>
+          <li><a href="#">Luxury Gift Set Series</a></li>
+          <li><a href="#">Niche series</a></li>
+          <li><a href="#">Attar</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-col-title">OUR NEWSLETTER</h4>
+        <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: var(--spacing-sm);">Sign up for the latest offers and exclusives.</p>
+        <div style="display: flex; gap: var(--spacing-3xs);">
+          <input type="email" placeholder="Your email" style="padding: var(--spacing-xs); background: #121215; border: 1px solid var(--color-border-subtle); color: #fff; flex-grow: 1; border-radius: 2px;">
+          <button style="padding: var(--spacing-xs) var(--spacing-sm); background: #fff; color: #000; border: none; font-weight: bold; cursor: pointer; border-radius: 2px;">➔</button>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align: center; padding-top: var(--spacing-lg); border-top: 1px solid var(--color-border-subtle); font-size: 0.75rem; color: var(--color-text-muted);">
+      Copyright © {{ 'now' | date: "%Y" }} {{ shop.name | default: "The Perfume Shop" }}. All Rights Reserved. Stratos System.
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": []
+}
+{% endschema %}

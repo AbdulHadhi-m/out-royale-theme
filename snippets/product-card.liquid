@@ -1,0 +1,35 @@
+{% comment %}
+  STRATOS THEME - SNIPPET: PRODUCT CARD
+  High-performance product card with quick-view modal trigger & cart toast action
+{% endcomment %}
+
+<article class="product-card" data-category="{{ product.category | default: 'niche' }}" data-gender="{{ product.gender | default: 'unisex' }}">
+  <div class="product-card__media">
+    <span class="product-card__badge">{{ product.badge | default: 'EXTRAIT DE PARFUM' }}</span>
+    <img src="{{ product.featured_image | asset_url }}" 
+         alt="{{ product.title | escape }}" 
+         class="product-card__img" 
+         loading="lazy" 
+         width="600" 
+         height="750">
+    <button class="product-card__quickview-btn" 
+            data-title="{{ product.title }}" 
+            data-price="{{ product.price }}" 
+            data-image="{{ product.featured_image | asset_url }}" 
+            data-notes="{{ product.notes }}">
+      QUICK VIEW
+    </button>
+  </div>
+  <div class="product-card__info">
+    <h3 class="product-card__title">{{ product.title }}</h3>
+    <div class="product-card__meta">
+      <span>{{ product.volume | default: '100ml / 3.4 fl. oz.' }}</span>
+      <span class="product-card__price">{{ product.price }}</span>
+    </div>
+    <div class="product-card__actions">
+      <button class="product-card__add-btn" data-item-name="{{ product.title }}">
+        + QUICK ADD TO CART
+      </button>
+    </div>
+  </div>
+</article>

@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "collection_categories": {
+      "type": "collection-categories",
+      "settings": {}
+    },
+    "product_grid": {
+      "type": "product-grid",
+      "settings": {}
+    }
+  },
+  "order": [
+    "collection_categories",
+    "product_grid"
+  ]
+}

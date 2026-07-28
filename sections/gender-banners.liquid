@@ -1,0 +1,84 @@
+{% comment %}
+  STRATOS THEME - SECTION: GENDER BANNERS
+{% endcomment %}
+
+<section id="gender-section" class="stratos-container" style="padding: var(--spacing-xl) 0;">
+  <div class="gender-banners">
+    <a href="{{ section.settings.men_link | default: '#crystal-section' }}" class="gender-banner-card">
+      {% if section.settings.men_image != blank %}
+        <img src="{{ section.settings.men_image | image_url: width: 800 }}" 
+             alt="{{ section.settings.men_title | escape }}" 
+             class="gender-banner-card__img">
+      {% else %}
+        <img src="{{ 'banner_men.png' | asset_url }}" 
+             alt="For Men's Perfume Collection" 
+             class="gender-banner-card__img">
+      {% endif %}
+      <div class="gender-banner-card__content">
+        <h2 class="gender-banner-card__title">{{ section.settings.men_title | default: "For Men's" }}</h2>
+        <span class="gender-banner-card__link">Shop Now</span>
+      </div>
+    </a>
+
+    <a href="{{ section.settings.women_link | default: '#crystal-section' }}" class="gender-banner-card">
+      {% if section.settings.women_image != blank %}
+        <img src="{{ section.settings.women_image | image_url: width: 800 }}" 
+             alt="{{ section.settings.women_title | escape }}" 
+             class="gender-banner-card__img">
+      {% else %}
+        <img src="{{ 'banner_women.png' | asset_url }}" 
+             alt="For Women's Perfume Collection" 
+             class="gender-banner-card__img">
+      {% endif %}
+      <div class="gender-banner-card__content">
+        <h2 class="gender-banner-card__title">{{ section.settings.women_title | default: "For Women's" }}</h2>
+        <span class="gender-banner-card__link">Shop Now</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Gender Banners",
+  "settings": [
+    {
+      "type": "text",
+      "id": "men_title",
+      "label": "Men's Banner Title",
+      "default": "For Men's"
+    },
+    {
+      "type": "image_picker",
+      "id": "men_image",
+      "label": "Men's Banner Image"
+    },
+    {
+      "type": "url",
+      "id": "men_link",
+      "label": "Men's Banner Link"
+    },
+    {
+      "type": "text",
+      "id": "women_title",
+      "label": "Women's Banner Title",
+      "default": "For Women's"
+    },
+    {
+      "type": "image_picker",
+      "id": "women_image",
+      "label": "Women's Banner Image"
+    },
+    {
+      "type": "url",
+      "id": "women_link",
+      "label": "Women's Banner Link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Gender Banners"
+    }
+  ]
+}
+{% endschema %}

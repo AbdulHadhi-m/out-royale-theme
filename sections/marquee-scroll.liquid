@@ -1,0 +1,42 @@
+{% comment %}
+  STRATOS THEME - SECTION: INFINITE SCROLLING MARQUEE
+  Zero-dependency 60fps CSS animation marquee
+{% endcomment %}
+
+<div class="stratos-marquee" id="marquee-{{ section.id }}">
+  <div class="stratos-marquee__track">
+    {% for i in (1..4) %}
+      <div class="stratos-marquee__item">
+        <span>OUT ROYALE</span>
+        <span class="stratos-marquee__dot"></span>
+        <span>PERFUME SHORE</span>
+        <span class="stratos-marquee__dot"></span>
+        <span>EXTRAIT DE PARFUM</span>
+        <span class="stratos-marquee__dot"></span>
+        <span>BASALT & SALINE WOOD</span>
+        <span class="stratos-marquee__dot"></span>
+        <span>EDITION 01</span>
+        <span class="stratos-marquee__dot"></span>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Marquee Announcement",
+  "settings": [
+    {
+      "type": "text",
+      "id": "text_content",
+      "label": "Marquee Text",
+      "default": "OUT ROYALE • PERFUME SHORE • EXTRAIT DE PARFUM"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Marquee Announcement"
+    }
+  ]
+}
+{% endschema %}

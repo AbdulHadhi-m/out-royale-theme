@@ -1,0 +1,32 @@
+{% comment %}
+  STRATOS THEME - SECTION: EDITORIAL BANNER (DARK BACKGROUND)
+{% endcomment %}
+
+<section style="padding: var(--spacing-3xl) 0; background: #000000; color: #ffffff;">
+  <div class="stratos-container">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--spacing-2xl); align-items: center;">
+      <div>
+        <h2 class="hero-slider__title">New Life of<br>Mysterious Perfume</h2>
+        <p style="color: var(--color-text-muted); margin-bottom: var(--spacing-lg); max-width: 500px;">
+          Discover a world of exquisite fragrances where luxury meets elegance. Our carefully curated collection features the finest perfumes from renowned brands and niche designers.
+        </p>
+        <a href="#crystal-section" class="btn-white">DISCOVER NOW</a>
+      </div>
+      <div style="text-align: center;">
+        <img src="{{ 'crystal_saga.png' | asset_url }}" alt="Mysterious Perfumes Assortment" style="width: 100%; max-width: 500px; border-radius: 4px; box-shadow: 0 20px 40px rgba(0,0,0,0.8);">
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Editorial Feature Banner",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Editorial Feature Banner"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,67 @@
+{% comment %}
+  STRATOS THEME - SECTION: HERO SLIDER BANNER
+{% endcomment %}
+
+<section class="hero-slider" id="hero-slider-{{ section.id }}">
+  <div class="hero-slider__bg-text">{{ section.settings.bg_text | default: "NISH" }}</div>
+  <div class="stratos-container">
+    <div class="hero-slider__grid">
+      <div>
+        <h1 class="hero-slider__title">{{ section.settings.title | default: "Fragrance That<br>Speaks Before You Do" }}</h1>
+        <a href="{{ section.settings.link | default: "#airshots-section" }}" class="btn-white">{{ section.settings.button_label | default: "View all" }}</a>
+      </div>
+      <div style="text-align: center;">
+        {% if section.settings.image != blank %}
+          <img src="{{ section.settings.image | image_url: width: 1000 }}" 
+               alt="{{ section.settings.title | strip_html | escape }}" 
+               style="width: 100%; max-width: 550px; border-radius: 4px; box-shadow: 0 30px 60px rgba(0,0,0,0.8);">
+        {% else %}
+          <img src="{{ 'hero_slider_1.png' | asset_url }}" 
+               alt="Afternoon and Accento Perfumes" 
+               style="width: 100%; max-width: 550px; border-radius: 4px; box-shadow: 0 30px 60px rgba(0,0,0,0.8);">
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero Slider Banner",
+  "settings": [
+    {
+      "type": "text",
+      "id": "bg_text",
+      "label": "Background Watermark Text",
+      "default": "NISH"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "label": "Title",
+      "default": "Fragrance That Speaks Before You Do"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Banner Image"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button Label",
+      "default": "View all"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Button Link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero Slider Banner"
+    }
+  ]
+}
+{% endschema %}

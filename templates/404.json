@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "hero_shore": {
+      "type": "hero-perfume-shore",
+      "settings": {
+        "title": "404 - PAGE NOT FOUND",
+        "description": "The page or essence you were searching for could not be found."
+      }
+    }
+  },
+  "order": [
+    "hero_shore"
+  ]
+}

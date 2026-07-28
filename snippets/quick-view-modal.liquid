@@ -1,0 +1,42 @@
+{% comment %}
+  STRATOS THEME - SNIPPET: QUICK VIEW MODAL
+  High-performance glassmorphic modal with scent profile breakdown & cart action
+{% endcomment %}
+
+<div id="quickview-modal" class="quickview-overlay" aria-hidden="true">
+  <div class="quickview-modal">
+    <button class="quickview-close" id="qv-close-btn" aria-label="Close modal">&times;</button>
+    
+    <div class="quickview-grid">
+      <div class="quickview-media">
+        <img id="qv-image" src="" alt="Product Quick View" width="500" height="625">
+      </div>
+
+      <div class="quickview-details">
+        <span class="stratos-label">HAUTE PARFUMERIE</span>
+        <h2 id="qv-title" class="stratos-heading-md" style="margin-top: var(--spacing-2xs);">Product Title</h2>
+        <div id="qv-price" style="font-family: var(--font-mono); font-size: 1.1rem; color: var(--color-accent-bronze); margin-top: var(--spacing-2xs);">₹0</div>
+        
+        <p id="qv-description" class="stratos-body" style="margin-top: var(--spacing-sm);">
+          An opulent perfume composition extracted from the finest natural sea minerals, botanical oils, and aged resins.
+        </p>
+
+        <!-- Volume / Size Selector -->
+        <div style="margin-top: var(--spacing-md);">
+          <label style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--color-text-muted); letter-spacing: 0.1em; display: block; margin-bottom: var(--spacing-2xs);">SELECT VOLUME</label>
+          <div class="size-selector">
+            <button class="size-btn active">50ml</button>
+            <button class="size-btn">100ml</button>
+            <button class="size-btn">200ml Extrait</button>
+          </div>
+        </div>
+
+        <div style="margin-top: var(--spacing-lg);">
+          <button id="qv-add-btn" class="stratos-cta-btn" style="width: 100%;">
+            <span>+ ADD TO CART</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

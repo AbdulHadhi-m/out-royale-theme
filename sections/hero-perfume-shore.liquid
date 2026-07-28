@@ -1,0 +1,86 @@
+{% comment %}
+  STRATOS THEME - SECTION: HERO PERFUME SHORE
+  High-performance, build-free Shopify Liquid Section
+{% endcomment %}
+
+<section class="hero-shore" id="hero-{{ section.id }}">
+  <div class="stratos-container">
+    <div class="hero-shore__grid">
+      <div class="hero-shore__content">
+        <span class="stratos-label">{{ section.settings.subtitle | default: "OUT ROYALE • PARFUMS DE CÔTE" }}</span>
+        <div class="hero-shore__title-group">
+          <h1 class="stratos-heading-xl">{{ section.settings.title | default: "PERFUME SHORE" }}</h1>
+          <p class="stratos-body">
+            {{ section.settings.description | default: "Distilled from dark basalt tides, wet mineral sands, and sea-drenched wood. An ode to raw ocean beauty wrapped in brutalist luxury." }}
+          </p>
+        </div>
+        <div style="margin-top: var(--spacing-sm);">
+          <a href="{{ section.settings.button_link | default: '#collection' }}" 
+             class="stratos-cta-btn" 
+             data-item-name="Out Royale - Perfume Shore 100ml">
+            <span>{{ section.settings.button_label | default: "EXPLORE ESSENCE" }}</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-shore__image-wrapper">
+        <img src="{{ section.settings.hero_image | image_url: width: 1200 | default: 'perfume_hero.png' | asset_url }}" 
+             alt="{{ section.settings.title | escape }}" 
+             class="hero-shore__image"
+             loading="eager"
+             width="800"
+             height="1000" />
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero Perfume Shore",
+  "settings": [
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "OUT ROYALE • PARFUMS DE CÔTE"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Main Heading",
+      "default": "PERFUME SHORE"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "Distilled from dark basalt tides, wet mineral sands, and sea-drenched wood."
+    },
+    {
+      "type": "image_picker",
+      "id": "hero_image",
+      "label": "Hero Image"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button Label",
+      "default": "EXPLORE ESSENCE"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button Link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero Perfume Shore"
+    }
+  ]
+}
+{% endschema %}

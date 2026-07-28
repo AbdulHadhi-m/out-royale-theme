@@ -1,0 +1,73 @@
+{% comment %}
+  STRATOS THEME - SECTION: SCENT PYRAMID EXPLORER
+  Interactive Top, Heart, and Base Olfactory Notes
+{% endcomment %}
+
+<section class="scent-pyramid" id="scent-pyramid-{{ section.id }}">
+  <div class="stratos-container">
+    <div class="scent-pyramid__header">
+      <span class="stratos-label">OLFACTORY STRUCTURE</span>
+      <h2 class="stratos-heading-lg">THE SCENT PYRAMID</h2>
+      <p class="stratos-body" style="max-width: 600px;">
+        An intricate composition engineered to unfold gradually over 18 hours on skin.
+      </p>
+    </div>
+
+    <div class="scent-pyramid__nav">
+      <button class="scent-tab-btn active" data-category="all">FULL COMPOSITION</button>
+      <button class="scent-tab-btn" data-category="top">TOP NOTES</button>
+      <button class="scent-tab-btn" data-category="heart">HEART NOTES</button>
+      <button class="scent-tab-btn" data-category="base">BASE NOTES</button>
+    </div>
+
+    <div class="scent-card-grid">
+      <!-- Top Note -->
+      <div class="scent-card" data-category="top">
+        <span class="scent-card__number">01 / TOP NOTE</span>
+        <h3 class="scent-card__title">SALINE SPRAY & BERGAMOT</h3>
+        <p class="scent-card__desc">
+          Initial burst of sea-cliff mist combined with cold-pressed Calabrian bergamot and crisp crushed ozone notes.
+        </p>
+      </div>
+
+      <!-- Heart Note 1 -->
+      <div class="scent-card" data-category="heart">
+        <span class="scent-card__number">02 / HEART NOTE</span>
+        <h3 class="scent-card__title">SMOKED BASALT ROCK</h3>
+        <p class="scent-card__desc">
+          Volcanic mineral acordes paired with wild black iris, evoking damp dark rocks washed by Atlantic tide pools.
+        </p>
+      </div>
+
+      <!-- Heart Note 2 -->
+      <div class="scent-card" data-category="heart">
+        <span class="scent-card__number">03 / HEART NOTE</span>
+        <h3 class="scent-card__title">BLACK AMBER ROSIN</h3>
+        <p class="scent-card__desc">
+          Viscous dark resin that warms on pulse points, introducing subtle metallic undertones and raw elegance.
+        </p>
+      </div>
+
+      <!-- Base Note -->
+      <div class="scent-card" data-category="base">
+        <span class="scent-card__number">04 / BASE NOTE</span>
+        <h3 class="scent-card__title">DRIFTWOOD & VETIVER</h3>
+        <p class="scent-card__desc">
+          A deeply grounding anchor of sun-bleached sea wood, smoky Haitian vetiver, and velvet obsidian musk.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Scent Pyramid Explorer",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Scent Pyramid Explorer"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,44 @@
+{% comment %}
+  STRATOS THEME - SECTION: ANNOUNCEMENT BAR
+{% endcomment %}
+
+{% if section.settings.show_announcement %}
+  <div class="top-announcement">
+    <div class="stratos-container top-announcement__content">
+      <div>📍 {{ section.settings.location_text | default: "Store Location" }} &nbsp;|&nbsp; ✉️ {{ section.settings.email_text | default: "info@theperfumeshop.co.in" }}</div>
+      <div>{{ section.settings.announcement_text | default: "New Collection Alert: Discover Our Latest Perfumes Today!" }}</div>
+    </div>
+  </div>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Announcement Bar",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_announcement",
+      "label": "Show Announcement Bar",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "location_text",
+      "label": "Location Text",
+      "default": "Store Location"
+    },
+    {
+      "type": "text",
+      "id": "email_text",
+      "label": "Email Address",
+      "default": "info@theperfumeshop.co.in"
+    },
+    {
+      "type": "text",
+      "id": "announcement_text",
+      "label": "Announcement Text",
+      "default": "New Collection Alert: Discover Our Latest Perfumes Today!"
+    }
+  ]
+}
+{% endschema %}

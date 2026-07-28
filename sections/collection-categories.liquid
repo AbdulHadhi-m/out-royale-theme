@@ -1,0 +1,83 @@
+{% comment %}
+  STRATOS THEME - SECTION: COLLECTION CATEGORIES
+  Inspired by theperfumeshop.co.in luxury category series navigator
+{% endcomment %}
+
+<section class="categories-section" style="padding: var(--spacing-2xl) 0; background: var(--color-bg-surface); border-bottom: 1px solid var(--color-border-subtle);">
+  <div class="stratos-container">
+    <div class="scent-pyramid__header" style="margin-bottom: var(--spacing-xl);">
+      <span class="stratos-label">EXPLORE BY SERIES</span>
+      <h2 class="stratos-heading-lg">LUXURY COLLECTION LINES</h2>
+    </div>
+
+    <div class="category-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--spacing-md);">
+      
+      <!-- Niche Series -->
+      <a href="#niche-series" class="category-card">
+        <div class="category-card__media">
+          <img src="{{ 'perfume_hero.png' | asset_url }}" alt="Niche Series" loading="lazy">
+        </div>
+        <h3 class="category-card__title">NICHE SERIES</h3>
+        <span class="category-card__subtitle">Haute Parfumerie</span>
+      </a>
+
+      <!-- Crystal Series -->
+      <a href="#crystal-series" class="category-card">
+        <div class="category-card__media">
+          <img src="{{ 'perfume_nuit.png' | asset_url }}" alt="Crystal Series" loading="lazy">
+        </div>
+        <h3 class="category-card__title">CRYSTAL SERIES</h3>
+        <span class="category-card__subtitle">Opulent EDP</span>
+      </a>
+
+      <!-- Pure Series -->
+      <a href="#pure-series" class="category-card">
+        <div class="category-card__media">
+          <img src="{{ 'perfume_ocean.png' | asset_url }}" alt="Pure Series" loading="lazy">
+        </div>
+        <h3 class="category-card__title">PURE SERIES</h3>
+        <span class="category-card__subtitle">Raw Ocean Extracts</span>
+      </a>
+
+      <!-- Air Shots -->
+      <a href="#airshots-series" class="category-card">
+        <div class="category-card__media">
+          <img src="{{ 'perfume_airshot.png' | asset_url }}" alt="Air Shots Series" loading="lazy">
+        </div>
+        <h3 class="category-card__title">AIR SHOTS</h3>
+        <span class="category-card__subtitle">Ambient Mists</span>
+      </a>
+
+      <!-- Attar Oils -->
+      <a href="#attar-series" class="category-card">
+        <div class="category-card__media">
+          <img src="{{ 'perfume_attar.png' | asset_url }}" alt="Attar Series" loading="lazy">
+        </div>
+        <h3 class="category-card__title">ATTAR OILS</h3>
+        <span class="category-card__subtitle">Pure Concentrates</span>
+      </a>
+
+      <!-- Luxury Gift Sets -->
+      <a href="#giftset-series" class="category-card">
+        <div class="category-card__media">
+          <img src="{{ 'perfume_giftset.png' | asset_url }}" alt="Perfume Gift Sets" loading="lazy">
+        </div>
+        <h3 class="category-card__title">LUXURY GIFT SETS</h3>
+        <span class="category-card__subtitle">Curated Trilogies</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Collection Categories",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Collection Categories"
+    }
+  ]
+}
+{% endschema %}

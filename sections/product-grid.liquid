@@ -1,0 +1,109 @@
+{% comment %}
+  STRATOS THEME - SECTION: PRODUCT GRID & LUXURY SERIES EXPLORER
+  Build-free, high-performance product gallery inspired by luxury fragrance collections
+{% endcomment %}
+
+<section class="product-section" id="products-{{ section.id }}">
+  <div class="stratos-container">
+    <div class="product-section__header">
+      <div>
+        <span class="stratos-label">EXCLUSIVE COLLECTIONS</span>
+        <h2 class="stratos-heading-lg">FRAGRANCE THAT SPEAKS</h2>
+      </div>
+      <div>
+        <p class="stratos-body" style="max-width: 450px;">
+          Explore our artisan series: Niche, Crystal, Pure, Air Shots, and Attar extraits.
+        </p>
+      </div>
+    </div>
+
+    <div class="product-grid">
+      <!-- Product 1: Niche Series -->
+      <article class="product-card">
+        <div class="product-card__media">
+          <span class="product-card__badge">NICHE SERIES</span>
+          <img src="{{ 'perfume_hero.png' | asset_url }}" 
+               alt="Out Royale - Nuit Littoral Extrait" 
+               class="product-card__img" 
+               loading="lazy" 
+               width="600" 
+               height="750">
+        </div>
+        <div class="product-card__info">
+          <h3 class="product-card__title">NUIT LITTORAL EXTRAIT</h3>
+          <div class="product-card__meta">
+            <span>100ml / 3.4 fl. oz.</span>
+            <span class="product-card__price">₹14,500</span>
+          </div>
+          <div class="product-card__actions">
+            <button class="product-card__add-btn" data-item-name="Nuit Littoral Extrait (100ml)">
+              + QUICK ADD TO CART
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 2: Crystal Series -->
+      <article class="product-card">
+        <div class="product-card__media">
+          <span class="product-card__badge">CRYSTAL SERIES</span>
+          <img src="{{ 'perfume_nuit.png' | asset_url }}" 
+               alt="Out Royale - Crystal Oud Eau de Parfum" 
+               class="product-card__img" 
+               loading="lazy" 
+               width="600" 
+               height="750">
+        </div>
+        <div class="product-card__info">
+          <h3 class="product-card__title">CRYSTAL OUD EDP</h3>
+          <div class="product-card__meta">
+            <span>50ml / 1.7 fl. oz.</span>
+            <span class="product-card__price">₹18,900</span>
+          </div>
+          <div class="product-card__actions">
+            <button class="product-card__add-btn" data-item-name="Crystal Oud EDP (50ml)">
+              + QUICK ADD TO CART
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 3: Pure Series -->
+      <article class="product-card">
+        <div class="product-card__media">
+          <span class="product-card__badge">PURE SERIES</span>
+          <img src="{{ 'perfume_ocean.png' | asset_url }}" 
+               alt="Out Royale - Océan Brûlé Pure Oil" 
+               class="product-card__img" 
+               loading="lazy" 
+               width="600" 
+               height="750">
+        </div>
+        <div class="product-card__info">
+          <h3 class="product-card__title">OCÉAN BRÛLÉ EXTRAIT</h3>
+          <div class="product-card__meta">
+            <span>100ml / 3.4 fl. oz.</span>
+            <span class="product-card__price">₹16,200</span>
+          </div>
+          <div class="product-card__actions">
+            <button class="product-card__add-btn" data-item-name="Océan Brûlé Extrait (100ml)">
+              + QUICK ADD TO CART
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Product Grid",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Product Grid"
+    }
+  ]
+}
+{% endschema %}

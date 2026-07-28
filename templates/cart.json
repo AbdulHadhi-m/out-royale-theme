@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "product_grid": {
+      "type": "product-grid",
+      "settings": {}
+    }
+  },
+  "order": [
+    "product_grid"
+  ]
+}

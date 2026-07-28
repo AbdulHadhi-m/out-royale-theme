@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "scent_pyramid": {
+      "type": "scent-pyramid",
+      "settings": {}
+    },
+    "product_grid": {
+      "type": "product-grid",
+      "settings": {}
+    }
+  },
+  "order": [
+    "scent_pyramid",
+    "product_grid"
+  ]
+}

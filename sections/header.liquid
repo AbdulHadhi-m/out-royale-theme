@@ -1,0 +1,47 @@
+{% comment %}
+  STRATOS THEME - SECTION: HEADER
+{% endcomment %}
+
+<header class="top-nav">
+  <div class="stratos-container top-nav__grid">
+    <a href="{{ routes.root_url }}" class="brand-logo">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+      </svg>
+      {{ shop.name | default: "THE PERFUME SHŌP" }}
+    </a>
+
+    <ul class="main-menu">
+      <li><a href="{{ routes.root_url }}" class="main-menu__link" style="color: var(--color-accent-gold);">HOME</a></li>
+      <li><a href="#series-section" class="main-menu__link">SHOP ▾</a></li>
+      <li><a href="#gender-section" class="main-menu__link">MEN</a></li>
+      <li><a href="#gender-section" class="main-menu__link">WOMEN</a></li>
+      <li><a href="#gender-section" class="main-menu__link">UNISEX</a></li>
+      <li><a href="#footer-section" class="main-menu__link">ABOUT US</a></li>
+      <li><a href="#footer-section" class="main-menu__link">CONTACT US</a></li>
+    </ul>
+
+    <div class="header-actions">
+      <button class="header-icon-btn" aria-label="Search">🔍</button>
+      <button class="header-icon-btn" aria-label="Account">👤</button>
+      <button class="header-icon-btn" aria-label="Wishlist">🤍 <span class="header-badge">0</span></button>
+      <button class="header-icon-btn js-open-cart" aria-label="Shopping Cart">
+        🛍️ <span class="header-badge js-cart-count">{{ cart.item_count | default: 1 }}</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menu",
+      "default": "main-menu"
+    }
+  ]
+}
+{% endschema %}

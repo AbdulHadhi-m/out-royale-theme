@@ -1,0 +1,55 @@
+{
+  "sections": {
+    "hero_slider": {
+      "type": "hero-slider",
+      "settings": {
+        "bg_text": "NISH",
+        "title": "Fragrance That<br>Speaks Before You Do",
+        "button_label": "View all"
+      }
+    },
+    "category_series": {
+      "type": "collection-categories",
+      "settings": {}
+    },
+    "airshots_grid": {
+      "type": "airshots-grid",
+      "settings": {}
+    },
+    "gender_banners": {
+      "type": "gender-banners",
+      "settings": {}
+    },
+    "crystal_series_grid": {
+      "type": "crystal-series-grid",
+      "settings": {}
+    },
+    "editorial_banner": {
+      "type": "editorial-banner",
+      "settings": {}
+    },
+    "handwash_grid": {
+      "type": "handwash-grid",
+      "settings": {}
+    },
+    "shop_by_notes": {
+      "type": "shop-by-notes",
+      "settings": {}
+    },
+    "testimonials": {
+      "type": "testimonials",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero_slider",
+    "category_series",
+    "airshots_grid",
+    "gender_banners",
+    "crystal_series_grid",
+    "editorial_banner",
+    "handwash_grid",
+    "shop_by_notes",
+    "testimonials"
+  ]
+}
